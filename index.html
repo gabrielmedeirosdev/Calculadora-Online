@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Online</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calculadora.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="#">Menu</a>
+            <div class="mobile-menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+            
+            <ul class="nav-list">
+                <li><a href="#calc">calculadora</a></li>
+                <li><a href="#contat">contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="fundo">
+        <div class="titulo1">
+            <h1 id="calc">Calculadora - Online</h1>   
+        </div>
+            
+        <div class="calculadora">
+            <p id="resultado"></p>
+            
+            <table>
+                <tr>
+                    <td><button onclick="clean()">C</button></td>
+                    <td><button onclick="back()">⇽</button></td>
+                    <td><button onclick="insert('/')">÷</button></td>
+                    <td><button onclick="insert('*')">×</button></td> 
+                </tr>
+                <tr>
+                    <td><button onclick="insert(7)">7</button></td>
+                    <td><button onclick="insert(8)">8</button></td>
+                    <td><button onclick="insert(9)">9</button></td>
+                    <td><button onclick="insert('-')">-</button></td>
+                </tr>
+                <tr>
+                    <td><button onclick="insert(4)">4</button></td>
+                    <td><button onclick="insert(5)">5</button></td>
+                    <td><button onclick="insert(6)">6</button></td>
+                    <td><button onclick="insert('+')">+</button></td>
+                </tr>
+                <tr>
+                    <td><button onclick="insert(1)">1</button></td>
+                    <td><button onclick="insert(2)">2</button></td>
+                    <td><button onclick="insert(3)">3</button></td>
+                    <td rowspan="2"><button class="personButton btn-igual" onclick="calcular()">=</button></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><button class="btn-zero" onclick="insert(0)">0</button></td>
+                    <td><button onclick="insert('.')">.</button></td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <footer id="contat">
+        <h2>Contato</h2>
+        <p>Fale Comigo.</p>
+
+        <section class="flex-center-coluna">
+            <div class="contatos_card-zap">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6oOY-JS25SUKUqkVgOlSqR-bmbgVYEAKgRrDwh67ibtb-5stlJDa5iX0&s=10" alt="telefone icon">
+                <a href="https://wa.me/5511964616414" target="_blank">(11) 96461-6414</a>
+            </div>
+
+            <div class="contatos_card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5rfVXnlUVAYRw0I85HwLhdzj8H7Qh7VTu4ay7czKhew&s=10" alt="email icon">
+                <a href="mailto:gabrielmedeirosprogramador@gmail.com" target="_blank">gabrielmedeirosprogramador@gmail.com</a>
+            </div>
+        </section>
+    </footer>
+
+</body>
+</html>
